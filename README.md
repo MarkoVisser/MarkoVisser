@@ -6,8 +6,8 @@ The thing I care about: making AI agents hold up inside workflows that answer to
 
 **Currently building**
 
-- `sans-calc-mcp`: an MCP server exposing SANS 10142-1 / IEC 60364 electrical calculations as tools agents can call
-- `elec-dist-design`: schema-driven distribution board design and validation, deliverables generated from YAML (open-core)
+- [`sans-calc-mcp`](https://github.com/MarkoVisser/sans-calc-mcp): an MCP server exposing SANS 10142-1 / IEC 60364 electrical calculations as tools agents can call
+- [`BusJam`](https://github.com/MarkoVisser/busjam): distribution boards as YAML, deliverables generated. Think WireViz, but for distribution boards (open-core)
 - Nine agents on Hermes, self-hosted: Directus/PostgreSQL, Chroma RAG, MCP tooling, Tailscale underneath
 
 **Background:** pharma automation under GxP/FDA (BMS, HVAC, environmental monitoring), agricultural IoT, five years self-employed building bespoke hardware from PCB to server stack. PLC, SCADA and instrumentation along the way. BTech Mechatronics; Pr.Eng registration in progress.
